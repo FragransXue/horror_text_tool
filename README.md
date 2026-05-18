@@ -107,28 +107,6 @@ dist/horror_text_tool.exe
 
 ---
 
-## **🛠 打包为 exe**
-
-使用 PyInstaller 打包：
-
-```powershell
-python -m pip install pyinstaller
-python -m PyInstaller --onefile --noconsole --name horror_text_tool --icon resources/icons/app_icon.ico main.py
-```
-
-> 打包完成后，exe 位于 `dist/horror_text_tool.exe`，可直接在 Windows 上运行。
-
-如果有资源文件（背景、字体、图标）需要打包，可用 `--add-data` 参数：
-
-```powershell
-python -m PyInstaller --onefile --noconsole --name horror_text_tool ^
---add-data "resources/fonts;resources/fonts" ^
---add-data "resources/icons;resources/icons" ^
---add-data "resources/images;resources/images" main.py
-```
-
----
-
 ## **⚠️ 注意事项**
 
 * Windows 默认字体对特殊符号支持有限，部分 Zalgo 或字符可能显示方框
@@ -139,16 +117,7 @@ python -m PyInstaller --onefile --noconsole --name horror_text_tool ^
 
 ## **📜 许可证**
 
-MIT License 或自定义许可（请自行添加 LICENSE 文件）
-
----
-
-## **💡 开发建议**
-
-* 功能模块独立，便于扩展新效果
-* 所有静态资源集中在 `resources/` 目录
-* 日志和历史版本机制方便调试和用户回退
-* 打包成 exe 后无需安装 Python
+MIT License 
 
 ---
 
