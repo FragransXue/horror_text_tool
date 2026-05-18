@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+*.spec
+logs/
+history/
+saved_results/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
