@@ -60,6 +60,12 @@ horror_text_tool/
 
 ---
 
+## 软件界面示例
+
+![](resources/images/screenshot.png)
+
+---
+
 ## **📦 安装与运行**
 
 ### 1. 克隆或下载项目
